@@ -1,0 +1,14 @@
+# Laporan yang dikumpulkan secara manual
+hasil_analisis.docx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
